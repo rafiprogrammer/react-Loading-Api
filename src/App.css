@@ -40,3 +40,19 @@
 .read-the-docs {
   color: #888;
 }
+.border{
+  border: 2px solid white;
+  margin: 5px;
+  padding: 5px;
+}
+.flex{
+  display: flex;
+}
+.border2{
+  border: 1px solid rgb(49, 76, 99);
+  border-radius: 10px;
+  margin-top: 10px;
+}
+.gap{
+  margin: 50px;
+}

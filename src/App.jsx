@@ -8,7 +8,7 @@ function App() {
   .then(res=>res.json())
   // Async Await fetch 
   const fetchFriends = async()=>{
-    const res= await fetch('https://jsonplaceholder.typicode.com/users');
+    const res= await fetch('https://jsonplaceholder.typicode.com/comments');
     return res.json()
 
   }
